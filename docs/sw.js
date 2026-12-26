@@ -1,5 +1,5 @@
 // 一度ひらけば 通信がなくても あそべる（つながる時は いつも新しい版を取りにいく）
-var CACHE = 'kawai-kishidan-bdb4dbbc87';
+var CACHE = 'kawai-kishidan-05a00c685c';
 var FILES = ["./","index.html","server_web.js","web_shim.js","manifest.json","icon-180.png","icon-192.png","icon-512.png"];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
